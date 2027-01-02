@@ -6,7 +6,7 @@
   "author": "mkusaka <hinoshita1992@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "ts-morph": "^28.0.0"
+    "ts-morph": "^29.1.1"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
